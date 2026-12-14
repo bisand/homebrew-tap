@@ -1,6 +1,6 @@
 cask "squint" do
-  version "0.1.14"
-  sha256 "74da7a17ff8154ff679b9a268fdcf39ab6233896257bdb16a893a763cd876531"
+  version "0.1.15"
+  sha256 "378201d5f9dd397b3e585e129dbe542b353c109bdf16159e5041a7900d6dab52"
 
   url "https://github.com/bisand/squint/releases/download/v#{version}/squint-#{version}-macos-universal.dmg"
   name "squint"
